@@ -9,7 +9,7 @@ This repository is the main entry point for my research, applied analytics and m
 | Project | Materials and focus |
 | --- | --- |
 | [North Carolina Opportunity Scholarship expansion](../projects/opportunity-scholarship/README.md) | Independent research overview, public-finance framework, and policy-analysis materials |
-| [Transportation access to education and training](../projects/transportation-access/README.md) | Carolina Impact Fellowship project scope, candidate sources, and proposed workflow |
+| [Transportation access to education and training](../projects/transportation-access/README.md) | Completed Carolina Impact Fellowship schedule audit with an interactive dashboard, journal-style report, and reproducibility package |
 
 ## Applied analytics and modeling
 

@@ -80,7 +80,6 @@ Record meaningful decisions and new evidence as the work happens. Label prelimin
 | Project | Next concrete evidence to add |
 | --- | --- |
 | Opportunity Scholarship | Exact source inventory, available years/geographies, and a feasible research question |
-| Transportation access | Selected geography and a verified sample of destinations, class times, and transit schedules |
 | Austin Animal Center | Current team question, contribution statement, and a documented cleaning/analysis example |
 | Firm-investment model | Original notebook, assignment context, and a verified fresh run |
 

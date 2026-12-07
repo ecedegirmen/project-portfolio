@@ -30,7 +30,7 @@ These examples are deliberately selected, rather than a representative county sa
 
 ## Methods and reproducibility
 
-The archive includes `build_product.py`, `verify_haywood_feed.py`, `cases.json`, `sources.json`, `access_results.csv`, and supporting verification records. The dashboard uses frozen schedule records rather than live transit queries. The original build script can regenerate its original report layout; the separately typeset journal-style PDF is the published final manuscript, so rebuilding may overwrite that design.
+The archive includes an offline dashboard, the same final manuscript linked above, `build_product.py`, `verify_haywood_feed.py`, `cases.json`, `sources.json`, `access_results.csv`, and supporting verification records. The dashboard uses frozen schedule records rather than live transit queries. The original build script can regenerate its original report layout; the separately typeset journal-style PDF is the published final manuscript, so rebuilding may overwrite that design.
 
 Source details, date-specific assumptions, and the AI-use attestation are documented in the published materials. AI assisted with source extraction, writing and editing, code generation/debugging, and checking calculations and layout; I reviewed the final research product.
 
