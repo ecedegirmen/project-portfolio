@@ -4,33 +4,24 @@
 
 **Context:** STOR 320, Methods of Data Science  
 **Tools:** R  
-**Status:** Team coursework in progress; analysis files not yet published here  
-**My role:** Team Interpreter, responsible for explaining findings, limitations, and questions for further investigation.
+**Status:** Completed team coursework; project summary available  
+**My role:** Team Interpreter and adoption-prediction analysis (Q1)
 
-## What we're working on
+## Project overview
 
-Our team is working with Austin Animal Center intake and outcome records. The project involves cleaning and restructuring the data, developing research questions, and exploring patterns.
+Our team used Austin Animal Center intake and outcome records to study two questions:
 
-The final question, analysis sample, and models will be documented alongside the submitted work. This overview does not report findings before they are ready.
+1. Can we predict whether an animal is adopted, and does the relationship between age and adoption differ for cats and dogs?
+2. Among animals that are adopted, what factors are associated with time to adoption?
 
-## Planned documentation and analysis checks
+## Approach
 
-1. Record the exact dataset releases, download dates, coverage, and variable definitions.
-2. Establish what a row represents in each file before joining intake and outcome records.
-3. Check identifiers, duplicates, repeated visits, date consistency, and missing values.
-4. Document any join keys, unmatched records, exclusions, and changes in row counts.
-5. Define the analysis sample and outcomes before presenting comparisons.
-6. Produce exploratory plots with denominators, units, and clear category definitions.
-7. Explain what patterns suggest, which explanations remain uncertain, and what further analysis would be useful.
-
-These are checks to complete and document, not a claim that all have already been performed.
+We linked intake and outcome records, checked data quality and unmatched records, and used exploratory visualization and statistical modeling to examine these questions. The team used grouped validation and a bootstrap check to assess the analysis. We interpreted the results in the context of the available shelter records, rather than treating observed associations as causal effects.
 
 ## My contribution
 
-As Interpreter, I help connect the statistical work to an explanation a reader can follow: what the result means, how the data and methods limit it, and what we should investigate next. The published project will also identify my specific code and writing contributions and credit my teammates.
+I focused on the first research question, predicting adoption and examining whether the relationship between age and adoption differed for cats and dogs. As the team's Interpreter, I helped translate statistical results into clear explanations, identify limitations, and communicate the practical meaning of the analysis. I also helped review and revise the final team report and presentation.
 
-## Intended portfolio materials
+## Project materials
 
-A project report, R/R Markdown analysis, selected figures, data-source documentation, and a contribution statement. Materials will be selected with the course's sharing requirements and the team's agreement in mind.
-
-**Next milestone:** Document the team's current question and my individual contributions, then prepare an analysis example that can be reproduced from its recorded source.
+The team completed and presented the final analysis. The report, slides, and analysis code are not published in this repository.
