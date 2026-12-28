@@ -16,7 +16,7 @@ This repository is the main entry point for my research, applied analytics and m
 | Project | Materials and focus |
 | --- | --- |
 | [Dynamic firm investment and AI capital](../projects/firm-investment/README.md) | Numerical-model documentation, contribution statement, and presentation slides |
-| [Austin Animal Center intake and outcomes](../projects/austin-animal-center/README.md) | R analysis overview, interpretation role, and planned documentation |
+| [Austin Animal Center intake and outcomes](../projects/austin-animal-center/README.md) | Completed STOR 320 team analysis in R, covering adoption prediction and time to adoption; individual contribution statement |
 
 ## Finance and investment projects
 
