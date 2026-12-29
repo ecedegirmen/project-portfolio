@@ -79,9 +79,9 @@ Record meaningful decisions and new evidence as the work happens. Label prelimin
 
 | Project | Next concrete evidence to add |
 | --- | --- |
-| Opportunity Scholarship | Exact source inventory, available years/geographies, and a feasible research question |
-| Austin Animal Center | Current team question, contribution statement, and a documented cleaning/analysis example |
-| Firm-investment model | Original notebook, assignment context, and a verified fresh run |
+| Opportunity Scholarship | Course policy synthesis completed; exact source inventory and feasible independent empirical question next |
+| Austin Animal Center | Team project completed; public summary and individual contribution documented |
+| Firm-investment model | Revised notebook, selected figures and team attribution published; further numerical diagnostics remain useful |
 
 ## Suggested structure as analysis files become available
 
