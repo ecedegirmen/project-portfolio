@@ -22,7 +22,7 @@ Projects that use data, programming, or economic models to examine a defined pro
 | Project | Focus | Current stage |
 | --- | --- | --- |
 | [Dynamic firm-investment model](projects/firm-investment/README.md) | Modeling firm investment decisions and exploring AI-labor substitution using numerical methods in Python | Completed · Revised Python notebook, documentation and slides |
-| [Austin Animal Center intake and outcomes](projects/austin-animal-center/README.md) | Analyzing adoption prediction and time to adoption using R, with attention to data quality, validation, and interpretation | Completed team coursework · Project summary |
+| [Austin Animal Center intake and outcomes](projects/austin-animal-center/README.md) | Reconciling and auditing shelter records, leading exploratory analysis, and developing and validating adoption-prediction models in R; team analysis of time to adoption | Completed team coursework · Project summary |
 
 ## Finance and investment projects
 
