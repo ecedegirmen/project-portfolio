@@ -8,21 +8,23 @@ This repository is the main entry point for my research, applied analytics and m
 
 | Project | Materials and focus |
 | --- | --- |
-| [North Carolina Opportunity Scholarship expansion](../projects/opportunity-scholarship/README.md) | Independent research overview, public-finance framework, and policy-analysis materials |
+| [North Carolina Opportunity Scholarship expansion](../projects/opportunity-scholarship/README.md) | Completed ECON 440 policy synthesis and independent empirical research plan |
 | [Transportation access to education and training](../projects/transportation-access/README.md) | Completed Carolina Impact Fellowship schedule audit with an interactive dashboard, journal-style report, and reproducibility package |
 
 ## Applied analytics and modeling
 
 | Project | Materials and focus |
 | --- | --- |
-| [Dynamic firm investment and AI capital](../projects/firm-investment/README.md) | Numerical-model documentation, contribution statement, and presentation slides |
+| [Dynamic firm investment and AI capital](../projects/firm-investment/README.md) | Revised Python notebook with saved figures, numerical-model documentation, contribution statement, and presentation slides |
 | [Austin Animal Center intake and outcomes](../projects/austin-animal-center/README.md) | Completed STOR 320 team analysis in R, covering adoption prediction and time to adoption; individual contribution statement |
 
 ## Finance and investment projects
 
 | Project | Materials and focus |
 | --- | --- |
-| [CapitalLens](../projects/capitallens/README.md) | AI-assisted investment-assumption reconciliation concept, workflow, illustrative output, validation plan, and showcase development |
+| [CapitalLens](../projects/capitallens/README.md) | AI-assisted investment-assumption reconciliation concept, workflow, illustrative output and validation plan; selected 2026 showcase finalist |
+| [Brookfield Residential Real Estate Development Cup](../projects/brookfield-development-cup/README.md) | First-place team development underwriting, sensitivity analysis, market feasibility, and individual contribution |
+| [ETF portfolio construction and investment strategy](../projects/etf-portfolio/README.md) | Completed ECON 425 simulated portfolio and investment prospectuses; reported return and benchmark comparison |
 
 Each project page identifies its current stage. Planned materials are distinguished from files already published.
 
