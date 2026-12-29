@@ -2,7 +2,7 @@
 
 **AI-assisted investment assumption reconciliation for analysts and investment committees**
 
-**Status:** Selected for presentation at the 2026 Investment Management for All: Wealth & Women AI Showcase at UNC Kenan-Flagler Business School
+**Status:** Concept selected as a finalist for presentation at the December 2, 2026 Investment Management for All: Wealth & Women AI Showcase at UNC Kenan-Flagler Business School. Product concept and validation plan documented; no production deployment claimed.
 
 [Back to project portfolio](../../README.md)
 
@@ -45,11 +45,11 @@ The language model would be one component of CapitalLens. The product value come
 
 A general-purpose AI assistant can perform parts of the task when an analyst selects the right files and writes the right prompts. CapitalLens is intended to run the same structured process across a team's working files and preserve the results for review.
 
-## Pilot and validation plan
+## Proposed pilot and validation plan
 
-The initial prototype will use the IM4A Fundamental Investing case. It will extract assumptions from a case memo and simple model, link them to the provided source packet, and generate a discrepancy report.
+The proposed prototype would use the IM4A Fundamental Investing case. It would extract assumptions from a case memo and simple model, link them to the provided source packet, and generate a discrepancy report.
 
-The demonstration will update one source or model input and show how the assumption ledger, affected conclusions, and review questions change. The pilot will compare CapitalLens with a manual review using two measures:
+A demonstration would update one source or model input and show how the assumption ledger, affected conclusions, and review questions change. The pilot would compare CapitalLens with a manual review using two measures:
 
 - Time required for the first reconciliation pass
 - Number of material discrepancies identified
@@ -60,12 +60,12 @@ CapitalLens is intended to support investment judgment, not replace it. The prop
 
 ## My contribution
 
-I developed the problem definition, product concept, workflow, validation plan, sample output, and investment-use cases. The project is currently moving from concept design toward a showcase-ready prototype and demonstration.
+I developed the problem definition, product concept, workflow, validation plan, sample output, and investment-use cases. The concept was selected for the December 2026 showcase. This page documents the design and proposed validation process rather than a deployed product.
 
-## Next steps
+## Potential next steps
 
 - Design the assumption-ledger data structure
 - Build a small working prototype using the Fundamental Investing case
 - Test model-to-source comparison and version updates
 - Document failure cases and human-review controls
-- Prepare the final showcase PDF and two-to-three-minute demonstration
+- Document the pilot and validated results if a working prototype is developed
