@@ -3,8 +3,8 @@
 [Back to portfolio](../../README.md)
 
 **Researcher:** Ece Degirmen, UNC Chapel Hill  
-**Context:** Independent undergraduate research  
-**Status:** Public finance framework developed around educational spillovers, household choice, and subsidy incidence. Data assessment is next.
+**Context:** ECON 440 public-finance synthesis project and independent undergraduate research  
+**Status:** Completed ECON 440 policy-analysis report and presentation (Fall 2026); independent empirical research remains in development.
 
 ## What I'm investigating
 
@@ -22,7 +22,7 @@ This milestone establishes the policy background and motivation.
 
 ## Public finance framework
 
-The Week 12 ECON 440 synthesis check-in informed three questions I will carry into the independent project. The expansion removed the household income cap and prior public school enrollment requirement. Household income continued to determine award amounts, which ranged from approximately $3,000 to $7,000 per student in 2024–25.
+The ECON 440 synthesis project developed three public-finance frameworks that I will carry into the independent project. The expansion removed the household income cap and prior public school enrollment requirement. Household income continued to determine award amounts, which ranged from $3,360 to $7,468 per student in 2024–25.
 
 | Framework | Question for the project |
 | --- | --- |
@@ -30,7 +30,17 @@ The Week 12 ECON 440 synthesis check-in informed three questions I will carry in
 | Education vouchers and household choice | How do funds restricted to eligible private school tuition and fees change families’ options and education spending? Responses may differ between families already using private schools and families newly able to consider them. |
 | Economic incidence and elasticity | How much of the subsidy reduces families’ net tuition, and how much could schools capture through higher tuition? Relative supply and demand elasticities help explain how prices, enrollment, and school capacity might respond. |
 
-The check-in establishes the analytical framework. Data assessment will determine which mechanisms the available records can address, including whether comparable tuition data are available to study subsidy incidence.
+The completed course report establishes the analytical framework. Data assessment will determine which mechanisms the available records can address, including whether comparable tuition data are available to study subsidy incidence.
+
+## Completed policy synthesis (December 2026)
+
+With a class partner, I completed a two-page policy-analysis report and presentation applying the three frameworks above to the 2024–25 expansion. We drew on legislative and administrative documentation, the NCSEAA annual report, a North Carolina Department of Public Instruction enrollment analysis, and published research on private-school subsidy incidence.
+
+- The report distinguished additional educational investment from changes in school sector or who pays for existing tuition.
+- It examined descriptive evidence on scholarship participation and prior public-school enrollment. In the DPI analysis, approximately 8.4% of recipients were matched to prior-year North Carolina public-school attendance; incomplete identifiers mean the remaining recipients' prior schooling cannot be inferred from that figure.
+- It evaluated how household demand and the elasticity of private-school supply could affect whether subsidy benefits appear in lower net tuition, higher tuition, increased enrollment or school revenue.
+
+The report applied economic theory and existing evidence; it did not estimate causal effects of the expansion. The independent extension will investigate which outcomes can be measured consistently and what empirical design the data support. The course report and slides are collaborative work and are not reproduced here.
 
 ## Data under assessment
 
@@ -67,4 +77,4 @@ A source register and variable dictionary will be added after the exact files an
 
 A research paper, documented analysis code, source and variable documentation, and figures with clear interpretation. I am developing this as an independent undergraduate research project, with the goal of publishing and submitting it for consideration at the ECON Undergraduate Research Symposium.
 
-**Published findings:** None yet. The next milestone is to verify the data inventory and narrow the empirical question to the outcomes the available sources can measure.
+**Independent empirical findings:** None yet. The next milestone is to verify the data inventory and narrow the empirical question to the outcomes the available sources can measure.
