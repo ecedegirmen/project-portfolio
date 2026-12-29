@@ -1,8 +1,8 @@
 # Investment in New Technology – Econ 590 Final Project
 
-[Back to portfolio](../../README.md) · [View presentation slides](ECON590_Slides.pdf)
+[Back to portfolio](../../README.md) · [View presentation slides](ECON590_Slides.pdf) · [Revised Python notebook](firm_investment_revised.ipynb)
 
-**My contribution:** I contributed across the group project and independently authored the original README. The original model, code, analysis, and presentation are collaborative work. The code revisions were implemented by me on October 2026.
+**My contribution:** I contributed across the group project and independently authored the original README. The original model, code, analysis, and presentation are collaborative work. I independently implemented the code revisions in October 2026.
 
 **Course:** Econ 590, Computational Methods for Economists, UNC Chapel Hill  
 **Instructor:** Marlon Azinovic-Yang  
@@ -141,9 +141,9 @@ Simulates T periods:
 
 ## 5. How to Run the Code
 
-The revised notebook is pending upload. The steps below apply once `590project_K-Investment_revised(1).ipynb` is available.
+The [revised Python notebook](firm_investment_revised.ipynb) is available with the computational cells and selected saved value/policy and simulation figures. Intermediate plots and notebook metadata were removed for readability; the computational source was preserved.
 
-1. Open `590project_K-Investment_revised(1).ipynb`
+1. Open `firm_investment_revised.ipynb` in Jupyter or a compatible notebook environment
 2. Ensure required packages are installed:
    ```
    pip install numpy matplotlib scipy
@@ -164,7 +164,7 @@ The revised notebook is pending upload. The steps below apply once `590project_K
 - For each σ, paths starting from low, medium, and high capital move toward similar levels, although endpoints still differ after 50 periods.
 
 **Interpretation:**  
-Within this model, easier substitution strengthens the incentive to invest in AI capital. Higher elasticity supports higher output and consumption in the tested simulations.
+Within this model, easier substitution strengthens the incentive to invest in AI capital. Higher elasticity supports higher output and consumption in the tested simulations. Labor is held fixed in the model, so the results are not estimates of employment displacement.
 
 ---
 
@@ -175,7 +175,7 @@ Generative AI (ChatGPT) was used to assist in reviewing the structure of the cod
 ---
 
 ### Revisions by Ece Degirmen — October 2026
-Corrected the nonnegative-investment bound and constrained simulated choices to the feasible range while retaining cubic interpolation. All nine tested paths have nonnegative investment and positive consumption. Documentation and figures reflect these changes; feasibility checks do not establish full numerical accuracy or global stability.
+Corrected the nonnegative-investment bound and constrained simulated choices to the feasible range while retaining cubic interpolation. A fresh execution of all computational cells on December 29, 2026 completed successfully. All nine tested paths had nonnegative investment and positive consumption. Documentation and figures reflect these changes; feasibility checks do not establish full numerical accuracy or global stability.
 
 ## 8. What's included in the project
 
@@ -183,7 +183,7 @@ Corrected the nonnegative-investment bound and constrained simulated choices to 
 | --- | --- |
 | [README.md](README.md) | Model, methods, interpretation, and contribution documentation |
 | [Presentation slides](ECON590_Slides.pdf) | Available PDF |
-| `590project_K-Investment_revised(1).ipynb` | Revised Python notebook; pending upload |  
+| [Revised notebook](firm_investment_revised.ipynb) | Available Python notebook with selected figures |  
 
 ---
 
