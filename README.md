@@ -12,7 +12,7 @@ Original research questions developed through economic reasoning, evidence, and 
 
 | Project | Focus | Current stage |
 | --- | --- | --- |
-| [Econ Undergraduate Research Seminar](https://econ.unc.edu/undergraduate/research/): [North Carolina Opportunity Scholarship expansion](projects/opportunity-scholarship/README.md) | Investigating who benefits from expanded school-voucher eligibility and what changes in participation and enrollment may mean for educational access and public spending | Public-finance framework developed around educational spillovers, household choice, and subsidy incidence; data assessment is next |
+| [Econ Undergraduate Research Seminar](https://econ.unc.edu/undergraduate/research/): [North Carolina Opportunity Scholarship expansion](projects/opportunity-scholarship/README.md) | Investigating who benefits from expanded school-voucher eligibility and what changes in participation and enrollment may mean for educational access and public spending | ECON 440 policy synthesis completed; independent empirical research in development |
 | [Carolina Impact Fellowship](https://carolinaacross100.unc.edu/student-engagement/carolina-impact-fellowship/): [Transportation access to education and training](projects/transportation-access/README.md) | Assessing whether transit routes and class schedules allow young adults to reach training and return home, identifying barriers that proximity alone can miss | Completed · [Live dashboard, final report, and reproducibility package](https://carolina-transportation-access.netlify.app/) |
 
 ## Applied analytics and modeling
@@ -21,7 +21,7 @@ Projects that use data, programming, or economic models to examine a defined pro
 
 | Project | Focus | Current stage |
 | --- | --- | --- |
-| [Dynamic firm-investment model](projects/firm-investment/README.md) | Modeling firm investment decisions and exploring AI-labor substitution using numerical methods in Python | Coursework completed; documentation and slides available |
+| [Dynamic firm-investment model](projects/firm-investment/README.md) | Modeling firm investment decisions and exploring AI-labor substitution using numerical methods in Python | Completed · Revised Python notebook, documentation and slides |
 | [Austin Animal Center intake and outcomes](projects/austin-animal-center/README.md) | Analyzing adoption prediction and time to adoption using R, with attention to data quality, validation, and interpretation | Completed team coursework · Project summary |
 
 ## Finance and investment projects
@@ -30,7 +30,9 @@ Investment analysis, professional casework, and product concepts developed for r
 
 | Project | Focus | Current stage |
 | --- | --- | --- |
-| [CapitalLens: AI investment-assumption reconciliation](projects/capitallens/README.md) | Designing an AI-assisted quality-control tool that compares investment models and memos with current source evidence and produces a traceable discrepancy report | Selected for presentation at the 2026 IM4A AI Showcase; prototype and final demonstration in development |
+| [CapitalLens: AI investment-assumption reconciliation](projects/capitallens/README.md) | Designing an AI-assisted quality-control tool that compares investment models and memos with current source evidence and produces a traceable discrepancy report | Selected finalist for the December 2026 IM4A AI Showcase; concept and validation plan documented |
+| [Brookfield Residential Real Estate Development Cup](projects/brookfield-development-cup/README.md) | Residential development underwriting, cash-flow and return sensitivities, market feasibility, and investment recommendation | Completed · First place overall (Team Wilmington) |
+| [ETF portfolio construction and investment strategy](projects/etf-portfolio/README.md) | Macroeconomic and sector research, allocation, performance attribution and risk analysis for a $100K simulated portfolio | Completed · First place in class; 5.08% reported return vs. 4.38% benchmark |
 
 ## How I approach the work
 
